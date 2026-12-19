@@ -7,8 +7,8 @@ from pathlib import Path
 import pytest
 from nmk.tests.tester import NmkBaseTester
 
-_MIN_PYTHON_VERSION = 10
-_MAX_PYTHON_VERSION = 14
+_MIN_PYTHON_VERSION = 11
+_MAX_PYTHON_VERSION = 15
 
 
 @dataclass
