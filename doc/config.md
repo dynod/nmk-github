@@ -164,6 +164,44 @@ Special keys for each object:
 - **`__if__`**: when set, generate this step if the provided condition is met
 - **`__unless__`**: when set, generate this step unless the provided condition is met
 
+---
+
+(githubBuildOutput)=
+
+### **`githubBuildOutput`** -- Github build output patterns
+
+| Type      | Default value                                                                                                                                                                              |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| List[str] | ["[${PROJECTDIR_NMK}](https://nmk.readthedocs.io/en/stable/file.html#built-in-config-items)/nmk.log\*", "[${outputDir}](https://nmk-base.readthedocs.io/en/stable/config.html#outputdir)"] |
+
+A list of paths to be archived as GitHub build output (usefull to check logs, test coverage, or any other build intermediate files).
+
+```{note}
+Patterns may be used, as specified in [actions/upload-artifact documentation](https://github.com/actions/upload-artifact#examples).
+```
+
+_<span style="color:green">Added in version 2.0.0</span>_
+
+---
+
+(githubBuildArtifacts)=
+
+### **`githubBuildArtifacts`** -- Github build artifacts patterns
+
+| Type      | Default value                                                                                 |
+| --------- | --------------------------------------------------------------------------------------------- |
+| List[str] | ["[${outputDir}](https://nmk-base.readthedocs.io/en/stable/config.html#outputdir)/artifacts"] |
+
+A list of paths to be archived as GitHub build artifacts (i.e. deliverables).
+
+```{note}
+Patterns may be used, as specified in [actions/upload-artifact documentation](https://github.com/actions/upload-artifact#examples).
+```
+
+_<span style="color:green">Added in version 2.0.0</span>_
+
+---
+
 ## Badges
 
 Following items help to configure generated badges related to Github details.

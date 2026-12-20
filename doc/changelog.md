@@ -18,6 +18,11 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 
 - Removed support for <font color="red">Python 3.10</font>
 
+### Configuration items
+
+- Added {ref}`${githubBuildArtifacts}<githubBuildArtifacts>` item to list paths to be archived as GitHub build artifacts
+- Added {ref}`${githubBuildOutput}<githubBuildOutput>` item to list paths to be archived as GitHub build output
+
 ---
 
 ## Release 1.2

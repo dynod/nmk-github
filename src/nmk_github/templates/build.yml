@@ -46,10 +46,10 @@ jobs:
             - name: Archive build output
               uses: actions/upload-artifact@v6.0.0
               with:
-                  name: Output-${{ '{{' }} matrix.os {{ '}}' }}-${{ '{{' }} matrix.version {{ '}}' }}
-                  path: |
-                    .nmk/nmk.log*
-                    out/
+                  name: {{ projectName }}-output-${{ '{{' }} matrix.os {{ '}}' }}-${{ '{{' }} matrix.version {{ '}}' }}
+                  include-hidden-files: true
+                  path: |{% for artifact_path in githubBuildOutput %}
+                    {{ artifact_path }}{% endfor %}
             - name: Build Failed!
               if: steps.build_n_tests.outcome == 'failure'
               uses: actions/github-script@v8.0.0
@@ -64,9 +64,9 @@ jobs:
             - name: Archive artifacts
               uses: actions/upload-artifact@v6.0.0
               with:
-                  name: Artifacts-${{ '{{' }} matrix.os {{ '}}' }}-${{ '{{' }} matrix.version {{ '}}' }}
-                  path: |
-                    out/artifacts/
+                  name: {{ projectName }}-artifacts-${{ '{{' }} matrix.os {{ '}}' }}-${{ '{{' }} matrix.version {{ '}}' }}
+                  path: |{% for artifact_path in githubBuildArtifacts %}
+                    {{ artifact_path }}{% endfor %}
 
 {% endif %}{% for extraStep in buildExtraSteps %}
             - {% for buildKey in extraStep %}{{ buildKey }}: {{ extraStep[buildKey] }}
