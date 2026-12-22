@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3.15",
 ]
 dependencies = [
-    "nmk-base",
+    "nmk-base >= 2.1.0",
     "Jinja2",
 ]
 description = "Github plugin for nmk build system"
@@ -49,6 +49,7 @@ Issues = "https://github.com/dynod/nmk/issues?q=is%3Aopen+is%3Aissue+label%3Aplu
 [dependency-groups]
 dev = [
     "nmk-badges",
+    "nmk-base",
     "nmk-doc",
     "nmk-python",
     "nmk-vscode",
