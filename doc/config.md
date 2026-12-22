@@ -102,9 +102,9 @@ List of operating systems (build images) for Github actions
 
 ### **`githubCommand`** -- Build command for Github actions
 
-| Type | Default value                 |
-| ---- | ----------------------------- |
-| str  | "./buildenv.sh run nmk tests" |
+| Type | Default value                                                                                                                                                                                                             |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| str  | "[${backendWrapper}](https://nmk-base.readthedocs.io/en/stable/config.html#backendwrapper) nmk tests"<br>_<span style="color:orange">Changed in version 2.1.0</span>_ -- previous value was "./buildenv.sh run nmk tests" |
 
 Command string to perform **`nmk`** build (+ tests) while running Github actions.
 
@@ -114,9 +114,9 @@ Command string to perform **`nmk`** build (+ tests) while running Github actions
 
 ### **`githubPackageCommand`** -- Package command for Github actions
 
-| Type | Default value                   |
-| ---- | ------------------------------- |
-| str  | "./buildenv.sh run nmk package" |
+| Type | Default value                                                                                                                                                                                                                 |
+| ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| str  | "[${backendWrapper}](https://nmk-base.readthedocs.io/en/stable/config.html#backendwrapper) nmk package"<br>_<span style="color:orange">Changed in version 2.1.0</span>_ -- previous value was "./buildenv.sh run nmk package" |
 
 Command string to perform **`nmk`** packaging while running Github actions.
 

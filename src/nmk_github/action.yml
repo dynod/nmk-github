@@ -16,10 +16,10 @@ config:
     - windows-latest
 
   # Build command for github action
-  githubCommand: ./buildenv.sh run nmk tests
+  githubCommand: ${backendWrapper} nmk tests
 
   # Package command for github action
-  githubPackageCommand: ./buildenv.sh run nmk package
+  githubPackageCommand: ${backendWrapper} nmk package
 
   # Github user
   githubUser:

@@ -8,6 +8,14 @@ Only interface and important behavior changes are listed here.
 The fully detailed changelog is also available on [Github](https://github.com/dynod/nmk-github/releases)
 ```
 
+## Release 2.1
+
+### Configuration items
+
+- Changed {ref}`${githubCommand}<githubCommand>` and {ref}`${githubPackageCommand}<githubPackageCommand>` to use [${backendWrapper}](https://nmk-base.readthedocs.io/en/stable/config.html#backendwrapper) instead of **buildenv.sh** script.
+
+---
+
 ## Release 2.0
 
 ### Supported python versions
