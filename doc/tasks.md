@@ -8,7 +8,7 @@ All tasks in this chapter are dependencies of the base [**`setup`**](https://nmk
 
 (actionsTask)=
 
-### **`gh.actions`** -- workflow file generation
+### 🐙.🎬 **`gh.actions`** -- workflow file generation
 
 This tasks generate the **{ref}`${githubAction}<githubAction>`** workflow file.
 

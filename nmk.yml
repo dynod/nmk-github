@@ -19,7 +19,7 @@ config:
 
   # Nmk dependencies
   pythonPackageRequirements:
-    - nmk-base >= 2.1.0
+    - nmk-base >= 2.3.0
     - Jinja2
 
   # Extra project data
