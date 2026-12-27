@@ -8,6 +8,19 @@ Only interface and important behavior changes are listed here.
 The fully detailed changelog is also available on [Github](https://github.com/dynod/nmk-github/releases)
 ```
 
+## Release 2.2
+
+### Configuration items
+
+- Removed deprecated items:
+  - **`githubLicense`** (replaced by [${projectLicense}](https://nmk-base.readthedocs.io/en/stable/config.html#projectlicense))
+  - **`githubLicenseFile`** (replaced by [${projectLicenseFile}](https://nmk-base.readthedocs.io/en/stable/config.html#projectlicensefile))
+- Now contributes to standard project information:
+  - [projectRepository](https://nmk-base.readthedocs.io/en/stable/config.html#projectrepository): set to project's main page URL on GitHub
+  - [projectIssuesTracker](https://nmk-base.readthedocs.io/en/stable/config.html#projectissuestracker): set to project's issues page URL on Github
+
+---
+
 ## Release 2.1
 
 ### Configuration items
